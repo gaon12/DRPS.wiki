@@ -1,0 +1,13 @@
+== 개요 ==
+본 프로젝트에서 구현되어야 하는 페이지 목록을 작성합니다. 페이지 내에 또 다른 페이지가 있는 경우, 하위 문서로 만들지 말고, 본 페이지에 1개 수준을 낮춰서 작성하고, 해당 문서 윗쪽에 상위 페이지 이름을 작성합니다.
+
+== 스플래시 화면 ==
+* [[스플래시]]
+
+== 하단 네비게이션 ==
+* [[페이지/홈|홈]] - [https://icons.expo.fyi/Index/Ionicons/home Ionicons home 아이콘] / [https://icons.expo.fyi/Index/Ionicons/home-outline Ionicons home-outline 아이콘]
+* [[페이지/재난 정보|재난 정보]] - [https://icons.expo.fyi/Index/Ionicons/newspaper Ionicons newspaper 아이콘] / [https://icons.expo.fyi/Index/Ionicons/newspaper-outline Ionicons newspaper-outline 아이콘]
+* [[페이지/대피소|대피소]] - [https://icons.expo.fyi/Index/Ionicons/map Ionicons map 아이콘] / [https://icons.expo.fyi/Index/Ionicons/map-outline Ionicons map-outline 아이콘]
+* [[페이지/의료 정보|의료 정보]] - [https://icons.expo.fyi/Index/Ionicons/medical Ionicons medical 아이콘] / [https://icons.expo.fyi/Index/Ionicons/medical-outline Ionicons medical-outline 아이콘]
+* [[페이지/설정|설정]] - [https://icons.expo.fyi/Index/Ionicons/settings Ionicons settings 아이콘] / [https://icons.expo.fyi/Index/Ionicons/settings-outline Ionicons medical-outline 아이콘]
+** [[페이지/설정/실험실|설정 - 실험실]]
