@@ -9,5 +9,5 @@
 * [[페이지/재난 정보|재난 정보]] - [https://icons.expo.fyi/Index/Ionicons/newspaper Ionicons newspaper 아이콘] / [https://icons.expo.fyi/Index/Ionicons/newspaper-outline Ionicons newspaper-outline 아이콘]
 * [[페이지/대피소|대피소]] - [https://icons.expo.fyi/Index/Ionicons/map Ionicons map 아이콘] / [https://icons.expo.fyi/Index/Ionicons/map-outline Ionicons map-outline 아이콘]
 * [[페이지/의료 정보|의료 정보]] - [https://icons.expo.fyi/Index/Ionicons/medical Ionicons medical 아이콘] / [https://icons.expo.fyi/Index/Ionicons/medical-outline Ionicons medical-outline 아이콘]
-* [[페이지/설정|설정]] - [https://icons.expo.fyi/Index/Ionicons/settings Ionicons settings 아이콘] / [https://icons.expo.fyi/Index/Ionicons/settings-outline Ionicons medical-outline 아이콘]
+* [[페이지/설정|설정]] - [https://icons.expo.fyi/Index/Ionicons/settings Ionicons settings 아이콘] / [https://icons.expo.fyi/Index/Ionicons/settings-outline Ionicons settings-outline 아이콘]
 ** [[페이지/설정/실험실|설정 - 실험실]]
